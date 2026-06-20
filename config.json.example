@@ -1,0 +1,24 @@
+{
+  "api_id": 12345,
+  "api_hash": "your_api_hash",
+  "phone": "+79123456789",
+  "app_version": "1.0",
+  "font_path": "NotoSans-Regular.ttf",
+  "proxy_enabled": true,
+  "proxy": {
+    "type": "socks5",
+    "server": "127.0.0.1",
+    "port": 1080,
+    "username": "",
+    "password": ""
+  },
+  "tdlib_path": "tdlib",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "dbname": "tganalyser",
+    "user": "tganalyser",
+    "password": "tganalyser",
+    "sslmode": "disable"
+  }
+}
